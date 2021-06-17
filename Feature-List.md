@@ -1,34 +1,29 @@
 # MVP List
-Pixel8, a Medium clone, is a website containing user submitted articles for anything video games. 
+Discord Clone, a Discord clone, is a chat client. 
 
 ### 1. New account creation
 ***
 * Users can sign up
 * Users can use demo log in before signing up
-* Users cannot use add comments, and like stories without signing up/in
-* Users cannot add/edit/delete stories without logging in
+* Users cannot view servers or post messages unless they are logged in.
+* Users cannot send/edit/delete comments without being logged in.
+* Users cannot delete servers or channels unless they are the server owner.
+* Users cannot delete other users' messages unless the user in question owns the server that those messages are in.
 
-### 2. Servers
+### 2. Messages
 ***
-* When signed in, users can join servers
-* Users can add/edit/delete their own servers
-
-
-### 3. Channels within servers
-***
-* Users can join channels
-* Users can add/edit/delete their own servers
-* Users have a list of friends with whom they can message
+* Logged in users can send/edit/delete messages in servers that they are members of.
+* Users can only DM users that they are friends or share servers with.
  
-### 4. Live Chat
+### 3. Direct Messages 
 ***
-* When signed in, user can send and receive messages
-* users can add/edit/delete their own messages
+* Users can add/edit/delete comments own comments
 
-### 5. Direct Messaging via private servers
+### 5. Add likes
 ***
-* When signed in, user can send and receive messages
-* Users can add/edit/delete their own messages in private servers
+* Users can add/remove likes to articles
+* Number of likes will be displayed
+* More likes will push the articles up on trending on the front page
 
 ### 6. Hosting on Heroku
 ***
