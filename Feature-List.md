@@ -16,17 +16,18 @@ Pixel8, a Medium clone, is a website containing user submitted articles for anyt
 
 ### 3. Channels within servers
 ***
-* When signed in, users can join channels
-* When signed in, users can add/edit/delete their own servers
+* Users can join channels
+* Users can add/edit/delete their own servers
  
 ### 4. Live Chat
 ***
-* When signed in, users can add/edit/delete their own messages
+* When signed in, user can send and receive messages
+* users can add/edit/delete their own messages
 
 ### 5. Direct Messaging via private servers
 ***
-* When signed in, users can add/edit/delete their own messages
-
+* When signed in, user can send and receive messages
+* Users can add/edit/delete their own messages in private servers
 
 ### 6. Hosting on Heroku
 ***
