@@ -36,14 +36,14 @@
 
 ## Pixels
 
-### Create Pixels
+### Sending Messages
 
 * As a logged in user, I want to be able to post new pixel.
   * When I'm on the `/new-pixel` page:
     * I can write and submit a new pixel.
       * So that I can share my walkthroughs/guides, thoughts, and favorite Pixels with my friends.
 
-### Viewing Pixels
+### Viewing Messages
 
 * As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Pixels.
   * When I'm on the `/pixels` page:
@@ -55,14 +55,14 @@
     * I can view the content of the Pixel, as well as the associated comments and likes.
       * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the comments.
 
-### Updating Pixels
+### Updating Messages
 
 * As a logged in user, I want to be able to edit my pixels by clicking an Edit button associated with the Pixels anywhere that Pixels appears.
   * When I'm on the `/pixels`, `/pixels/:id`, or `/users/:id/pixels` pages:
     * I can click "Edit" to make permanent changes to pixels I have posted.
       * So that I can fix any errors I make in my pixels.
 
-### Deleting Pixels
+### Deleting Messages
 
 * As a logged in user, I want to be able to delete my pixels by clicking a Delete button associated with the Pixels anywhere that Pixels appears.
   * When I'm on the `/pixels`, `/pixels/:id`, or `/users/:id/pixels` pages:
