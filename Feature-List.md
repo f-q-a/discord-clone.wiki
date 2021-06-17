@@ -18,6 +18,7 @@ Pixel8, a Medium clone, is a website containing user submitted articles for anyt
 ***
 * Users can join channels
 * Users can add/edit/delete their own servers
+* Users have a list of friends with whom they can message
  
 ### 4. Live Chat
 ***
