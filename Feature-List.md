@@ -6,28 +6,32 @@ Discord Clone, a Discord clone, is a chat client.
 * Users can sign up
 * Users can use demo log in before signing up
 * Users cannot view servers or post messages unless they are logged in.
-* Users cannot send/edit/delete comments without being logged in.
-* Users cannot delete servers or channels unless they are the server owner.
-* Users cannot delete other users' messages unless the user in question owns the server that those messages are in.
 
-### 2. Messages
+### 2. Servers
 ***
-* Logged in users can send/edit/delete messages in servers that they are members of.
-* Users can only DM users that they are friends or share servers with.
- 
-### 3. Direct Messages 
-***
-* Users can add/edit/delete comments own comments
+* Users can create/edit/delete servers 
+* Users can invite other users to join their servers.
+* Users can create/edit/delete channels in their servers.
+* Users can delete messages belonging to other users only if they are the server owner.
 
-### 5. Add likes
+### 3. Channels within servers 
 ***
-* Users can add/remove likes to articles
-* Number of likes will be displayed
-* More likes will push the articles up on trending on the front page
+* Users can view messages in servers that they are members of.
+
+### 4. Live Chat
+***
+* Users can add/edit/delete their own messages.
+
+### 5. Direct Messaging via Private Servers
+***
+* Logged in users can send and receive private messages
+* Users can add/edit/delete messages in their private servers (only applies to their own messages)
+* Users have a friends list in their private server containing other users whom they can send private messages to
+* Friends List supports CRUD operations (Delete friend, Add friend, View friends)
 
 ### 6. Hosting on Heroku
 ***
-* Up and running!!
+* Work in progress
 
 ### 7. Production README
 ***
