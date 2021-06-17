@@ -8,27 +8,25 @@ Pixel8, a Medium clone, is a website containing user submitted articles for anyt
 * Users cannot use add comments, and like stories without signing up/in
 * Users cannot add/edit/delete stories without logging in
 
-### 2. Stories
+### 2. Servers
 ***
-* When not signed in, users can read stories
-* When signed in, users can add/edit/delete stories
-* Users can only edit/delete own stories
-* Stories have tags and genres to be sorted by on the users feed
+* When signed in, users can join servers
+* Users can add/edit/delete their own servers
 
-### 3. Follow users
+
+### 3. Channels within servers
 ***
-* Users can follow users to display on their homepage
-* Users can unfollow users
+* When signed in, users can join channels
+* When signed in, users can add/edit/delete their own servers
  
-### 4. Add comments
+### 4. Live Chat
 ***
-* Users can add/edit/delete comments own comments
+* When signed in, users can add/edit/delete their own messages
 
-### 5. Add likes
+### 5. Direct Messaging via private servers
 ***
-* Users can add/remove likes to articles
-* Number of likes will be displayed
-* More likes will push the articles up on trending on the front page
+* When signed in, users can add/edit/delete their own messages
+
 
 ### 6. Hosting on Heroku
 ***
