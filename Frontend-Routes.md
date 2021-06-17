@@ -6,7 +6,7 @@
 ## `/signup`
 * This page displays a sign up form
 
-## `/users/:userId
+## `/users/:userId`
 * This page will display profile component where we can modify settings
 
 ## `/channel`
