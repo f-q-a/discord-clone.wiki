@@ -3,7 +3,7 @@
 ## `/`
 * Splash Page
 
-## `/channels/userId/serverId/channelId`
+## `/channels/serverId/channelId`
 * This page displays an the users interface, components will be created conditionally
   * server list
   * channels/friends list
