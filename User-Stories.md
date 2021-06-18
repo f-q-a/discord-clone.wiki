@@ -62,23 +62,44 @@
   * in the server menu:
     * I can click "Delete" to permanently delete a server.
 
-## Messages
+## Channels
+
+### Creating Channels
 * As a logged in user, I want to be able to create channels in my servers.
     * While I am in any of my servers:
         * I can create named channels where users will be able to post messages
 
+### Viewing Channels
+
+* As a logged in _or_ logged out user, I want to be able to view all the channels in each of my servers.
+  * When I'm in a server:
+    * I can view all the channels in the server.
+    * I can select any channel in a server to view the messages posted in that channel.
+
+### Updating Channels
+
+* As a logged in user, I want to be able to edit the channels in my server by clicking an Edit button associated with each channel.
+  * In the channel menu:
+    * I can click "Edit" to make permanent changes to the channels in my servers.
+      * So that I can change the name and channel icon.
+
+### Deleting Channels
+
+* As a logged in user, I want to be able to delete my channels by clicking a Delete button associated with that channel.
+  * in the channel menu:
+    * I can click "Delete" to permanently delete a channel.
+
+## Messages
+
 ### Sending Messages
 
 * As a logged in user, I want to be able to send new messages.
-  * When I'm in a server:
-    * I can view the channels and messages in the channels that are a part of that server.
-    * I can view a list of all the other users who are also members of that server.
-     * When I am in a channel:
-      * I can post messages in a channel.
+  * When I'm in a channel:
+    * I can post messages in that channel.
 
 ### Viewing Messages
 
-* As a logged in _or_ logged out user, I want to be able to view the latest messages posted in a server's channels.
+* As a logged in user, I want to be able to view the latest messages posted in any channel I select in the servers I am in.
   * When I'm in a channel:
     * I can view the ten most recently posted messages
       * So that I can read and interact with the thoughts and memes of my fellow server members.
