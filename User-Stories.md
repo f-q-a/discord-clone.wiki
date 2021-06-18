@@ -38,6 +38,34 @@
 
 ### Creating Servers
 * As a logged in user, I want to be able to create my own servers.
+    * While I am on the home page:
+        * I can create my own servers
+
+### Viewing Servers
+
+* As a logged in _or_ logged out user, I want to be able to view all the servers I have     joined
+  * When I'm in a server:
+    * I can view all the channels in that server.
+    * I can select any channel in that server to view the messages posted in that channel.
+    * I can view all the users in that server.
+
+### Updating Servers
+
+* As a logged in user, I want to be able to edit my servers by clicking an Edit button associated with each server.
+  * In the server menu:
+    * I can click "Edit" to make permanent changes to the servers I own.
+      * So that I can change the name and server icon.
+
+### Deleting Servers
+
+* As a logged in user, I want to be able to delete my servers by clicking a Delete button associated with that server.
+  * in the server menu:
+    * I can click "Delete" to permanently delete a server.
+
+## Messages
+* As a logged in user, I want to be able to create channels in my servers.
+    * While I am in any of my servers:
+        * I can create named channels where users will be able to post messages
 
 ### Sending Messages
 
@@ -45,9 +73,8 @@
   * When I'm in a server:
     * I can view the channels and messages in the channels that are a part of that server.
     * I can view a list of all the other users who are also members of that server.
-     * When I am in a channel: 
-      * I can view messages posted in that channel, as they are sent, edited, and deleted in real time.
-      * I can send, edit, and delete messages in that channel.
+     * When I am in a channel:
+      * I can post messages in a channel.
 
 ### Viewing Messages
 
