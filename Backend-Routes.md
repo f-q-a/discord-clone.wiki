@@ -6,6 +6,13 @@ User Routes
 | PUT | /api/user/:id  | Edit User |
 | DELETE | /api/user/:id  | Delete |
 
+Relations Routes
+| Method | Route | Response|
+| --------------- | --------------- | --------------- |
+| POST | /api/relations/| Add user |
+| PUT | /api/relations/| Edit User |
+| DELETE | /api/relations/ | Delete |
+
 Server Routes
 | Method | Route | Response|
 | --------------- | --------------- | --------------- |
