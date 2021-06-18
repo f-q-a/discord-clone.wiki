@@ -9,7 +9,7 @@
 ## `/users/:userId`
 * This page will display profile component where we can modify settings
 
-## `/channel/???`
+## `/channels/???`
 * This page displays an the users interface, components will be created conditionally
   * server list
   * channels/friends list
