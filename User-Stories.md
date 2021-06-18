@@ -34,37 +34,38 @@
     * I can log out of my account and be redirected to a page displaying recent Pixels.
       * So that I can easily log out to keep my information secure.
 
-## Pixels
+## Servers
+
+### Creating Servers
+* As a logged in user, I want to be able to create my own servers.
 
 ### Sending Messages
 
-* As a logged in user, I want to be able to post new pixel.
-  * When I'm on the `/new-pixel` page:
-    * I can write and submit a new pixel.
-      * So that I can share my walkthroughs/guides, thoughts, and favorite Pixels with my friends.
+* As a logged in user, I want to be able to send new messages.
+  * When I'm in a server:
+    * I can view the channels and messages in the channels that are a part of that server.
+    * I can view a list of all the other users who are also members of that server.
+     * When I am in a channel: 
+      * I can view messages posted in that channel, as they are sent, edited, and deleted in real time.
+      * I can send, edit, and delete messages in that channel.
 
 ### Viewing Messages
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Pixels.
-  * When I'm on the `/pixels` page:
-    * I can view the ten most recently posted pixels.
-      * So that I can read and interact with the thoughts and memes of my friends.
-
-* As a logged in _or_ logged out user, I want to be able to view a specific Pixels and its associated comments and likes.
-  * When I'm on the `/pixels/:id` page:
-    * I can view the content of the Pixel, as well as the associated comments and likes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the comments.
+* As a logged in _or_ logged out user, I want to be able to view the latest messages posted in a server's channels.
+  * When I'm in a channel:
+    * I can view the ten most recently posted messages
+      * So that I can read and interact with the thoughts and memes of my fellow server members.
 
 ### Updating Messages
 
-* As a logged in user, I want to be able to edit my pixels by clicking an Edit button associated with the Pixels anywhere that Pixels appears.
-  * When I'm on the `/pixels`, `/pixels/:id`, or `/users/:id/pixels` pages:
-    * I can click "Edit" to make permanent changes to pixels I have posted.
-      * So that I can fix any errors I make in my pixels.
+* As a logged in user, I want to be able to edit my messages by clicking an Edit button associated with a message.
+  * When I am in a channel:
+    * I can click "Edit" to make permanent changes to messages I have posted.
+      * So that I can fix any errors I made in my messages.
 
 ### Deleting Messages
 
-* As a logged in user, I want to be able to delete my pixels by clicking a Delete button associated with the Pixels anywhere that Pixels appears.
-  * When I'm on the `/pixels`, `/pixels/:id`, or `/users/:id/pixels` pages:
-    * I can click "Delete" to permanently delete a Pixel I have posted.
+* As a logged in user, I want to be able to delete my messages by clicking a Delete button associated with a message.
+  * When I am in a channel:
+    * I can click "Delete" to permanently delete a message I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
